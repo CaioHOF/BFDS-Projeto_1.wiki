@@ -1,14 +1,24 @@
 A sua Exchange deve trabalhar com **3 tipos de criptomoedas**: ​
 
 **Bitcoin**:​
+
 Cobra uma taxa de 2% na compra de bitcoin​
+
 Cobra uma taxa de 3% na venda de bitcoin​
+
 **Ethereum**:​
+
 Cobra uma taxa de 1% na compra de ethereum​
+
 Cobra uma taxa de 2% na venda de ethereum​
+
 **Ripple**:​
+
 Cobra uma taxa de 1% na compra de ripple​
+
 Cobra uma taxa de 1% na venda de ripple
+
+
 
 **Você deverá criar uma aplicação em C com funcionalidades para o usuário investidor conseguir as seguintes operações via console:​**
 
