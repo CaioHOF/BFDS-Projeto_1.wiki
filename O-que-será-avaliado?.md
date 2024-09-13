@@ -31,3 +31,9 @@
     - Entrega apenas do binário, sem o código
     - Apenas receberão notas os participantes do projeto que tiverem commits que foram feito merge na branch main/master. Integrantes que não tiverem commits que tiveram merge na main não receberão nota
     - O projeto possui commits realizados após o horário final da entrega do projeto
+
+
+
+
+
+
