@@ -22,7 +22,7 @@
     - Uso de tipos corretos para dados
     - Tratamento correto dos dados inseridos pelo usuário
 
-**Critérios para _zerar_o projeto**:
+4. **Critérios para _zerar_o projeto**:
 
     - Plágio ou cópia mesmo que parcial
     - Programa que não compila/executa no replit
