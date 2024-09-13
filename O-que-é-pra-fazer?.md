@@ -33,7 +33,7 @@ O programa deve armazenar os dados de no **máximo 10 usuários e o histórico d
 **O que deve ser entregue**
 O link para um repositório do github/gitlab contendo todo o código desenvolvido para resolver o problema e um README.md contendo:
 
-**o objetivo do projeto**
+**O objetivo do projeto**
 
 -a forma de compilação e execução
 -uma breve explicação sobre a forma de uso do programa
